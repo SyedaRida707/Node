@@ -3,7 +3,7 @@
 * **Open-source, server-side** JavaScript runtime.
 * Allows you to run **JavaScript on your machine or servers.**
 * Built on the **V8 JavaScript engine** for speed.
-* **Robust ecosystem with npm**
+* **Robust ecosystem with npm** (means Node.js has a large collection of ready-made packages and tools that developers can use in their projects.)
 
 # Open Source?
 
