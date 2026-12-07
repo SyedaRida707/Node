@@ -32,7 +32,7 @@ JavaScript runtime environment refers to the **environment where your JavaScript
 **With Node.js:**
 Node.js allows JavaScript to **run outside the browser, on the server.**
 It provides tools to interact with the system, like:
-* **File system** (read/write files).
+* **File system** (Read, create, update and delete files.).
 * **Network** (handle HTTP requests).
 * **Database** (connect to databases like MongoDB or MySQL).
 
