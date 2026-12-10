@@ -74,6 +74,7 @@ This is called Non-Blocking I/O.
 
 ### Scalable for Modern Applications:
 Scalable means an application can handle more users and requests as it grows.
+
 Ideal for real-time applications like chat apps, streaming platforms, or online games.
 
 # Is it a Language or a Framework?
