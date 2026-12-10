@@ -62,9 +62,18 @@ Examples:
 * It can handle thousands of simultaneous connections with ease.
 
 ### Event-Driven and Non-Blocking I/O:
-* Unlike traditional servers that block a thread for each request, Node.js uses an asynchronous model, making it highly efficient for handling multiple tasks.
+Node.js can handle multiple operations without waiting for each operation to finish one by one.
+
+Example:
+
+Suppose a server needs to read a file.
+
+Instead of stopping all other work while waiting for the file, Node.js can continue handling other tasks.
+
+This is called Non-Blocking I/O.
 
 ### Scalable for Modern Applications:
+Scalable means an application can handle more users and requests as it grows.
 Ideal for real-time applications like chat apps, streaming platforms, or online games.
 
 # Is it a Language or a Framework?
