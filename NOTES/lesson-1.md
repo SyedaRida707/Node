@@ -81,4 +81,26 @@ Ideal for real-time applications like chat apps, streaming platforms, or online 
 
 Node.js is not a programming language or a framework, but rather a JavaScript runtime environment that allows developers to run JavaScript outside of a browser
 
+# What is a Server?
+A server is a computer or system that receives requests from clients and sends responses back.
 
+In simple words, a server provides data or services to other computers and applications.
+### Real-Life Example
+Suppose you open an online shopping website and search for a product.
+1. You search for a product on the website.
+2. Your browser sends a request to the server.
+3. The server finds the product information.
+4. The server sends a response.
+5. Your browser displays the product.
+
+### Important Terms
+Term	Meaning
+Client	A device or application that sends a request
+Server	A system that receives requests and sends responses
+Request	A message sent by the client
+Response	An answer sent by the server
+Database	A place where application data is storedClient-Server Communication
+
+Client → Request → Server
+
+Client ← Response ← Server
