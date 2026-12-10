@@ -95,10 +95,15 @@ Suppose you open an online shopping website and search for a product.
 
 ### Important Terms
 Term	Meaning
+
 Client	A device or application that sends a request
+
 Server	A system that receives requests and sends responses
+
 Request	A message sent by the client
+
 Response	An answer sent by the server
+
 Database	A place where application data is storedClient-Server Communication
 
 Client → Request → Server
