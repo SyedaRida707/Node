@@ -133,3 +133,34 @@ console.log("Hello Node.js");
 ```
 
 Both use JavaScript, but they run in different environments.
+
+## How Does Node.js Work?
+
+Node.js uses different components to run JavaScript code and handle asynchronous tasks.
+
+### 1. V8 Engine
+
+- V8 is a JavaScript engine developed by Google.
+- It converts JavaScript code into machine code and executes it.
+- Node.js uses V8 to run JavaScript code.
+
+### 2. Libuv
+
+- Libuv is a library used by Node.js.
+- It handles asynchronous operations.
+- It provides the Event Loop and Thread Pool.
+- It helps Node.js perform tasks without blocking JavaScript execution.
+
+### 3. Event Loop
+
+- The Event Loop manages asynchronous tasks.
+- It checks when asynchronous operations are completed.
+- It helps Node.js handle other tasks while waiting for asynchronous operations.
+
+### Quick Revision
+
+| Component | Work |
+|---|---|
+| V8 Engine | Executes JavaScript code |
+| Libuv | Handles asynchronous operations |
+| Event Loop | Manages asynchronous tasks |
