@@ -108,3 +108,28 @@ Suppose you open an online shopping website and search for a product.
 Client → Request → Server
 
 Client ← Response ← Server
+
+
+## JavaScript vs Node.js
+
+| JavaScript in Browser | Node.js |
+|---|---|
+| Runs inside a browser | Runs outside a browser |
+| Mainly used for frontend | Commonly used for backend |
+| Can access the DOM | Does not directly provide browser DOM |
+| Uses `document` and `window` | Uses Node.js APIs |
+| Handles UI events | Can create servers |
+
+**Example:**
+
+JavaScript in Browser:
+```js
+console.log("Hello Browser");
+```
+
+JavaScript in Node.js:
+```js
+console.log("Hello Node.js");
+```
+
+Both use JavaScript, but they run in different environments.
