@@ -44,6 +44,13 @@ Node.js uses **Google Chrome's V8 engine** to compile JavaScript into machine co
 ### Built-in APIs:
 Node.js comes with **built-in APIs** (like fs for file systems or http for servers) so you can build powerful applications without extra libraries.
 
+Node.js provides built-in modules that help us perform different tasks without installing extra packages.
+
+Examples:
+- fs – Used to work with files.
+- http – Used to create HTTP servers.
+- path – Used to work with file and folder paths.
+
 # Why Do We Need Node.js?
 
 ### Single Language for Full Stack Development:
