@@ -93,18 +93,17 @@ Suppose you open an online shopping website and search for a product.
 4. The server sends a response.
 5. Your browser displays the product.
 
-### Important Terms
-Term	Meaning
+## Important Terms
 
-Client	A device or application that sends a request
+| Term | Meaning |
+|---|---|
+| Client | A device or application that sends a request. |
+| Server | A system that receives requests and sends responses. |
+| Request | A message sent by the client to the server. |
+| Response | An answer sent by the server to the client. |
+| Database | A place where application data is stored. |
 
-Server	A system that receives requests and sends responses
-
-Request	A message sent by the client
-
-Response	An answer sent by the server
-
-Database	A place where application data is storedClient-Server Communication
+## Client-Server Communication
 
 Client → Request → Server
 
