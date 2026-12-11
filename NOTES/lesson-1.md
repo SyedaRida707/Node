@@ -281,32 +281,25 @@ It allows us to write and execute JavaScript commands directly in the terminal w
 **Example:**
 
 Open your terminal or CMD and type:
-
+```bash
     node
+```
 
 Now you are inside the Node.js REPL.
 
 Write JavaScript code:
-
+```bash
     2 + 3
+```
 
-Output:
-
-    5
-
-Another example:
-
-    console.log("Hello World");
-
-Output:
-
-    Hello World
+Output:5
 
 ### Exit REPL
 
 To exit REPL, type:
-
+```bash
     .exit
+```
 
 ## CLI (Command Line Interface)
 
@@ -320,18 +313,16 @@ CLI stands for **Command Line Interface**.
 First, create a JavaScript file named `app.js`.
 
 Write the following code:
-
+```bash
     console.log("Hello World");
+```
 
 Now run this command in the terminal:
-
+```bash
     node app.js
+```
 
-Output:
-
-    Hello World
-
-**In simple words:** CLI allows you to run JavaScript files and interact with Node.js using terminal commands.
+Output: Hello World
 
 ## Difference Between REPL and CLI
 
