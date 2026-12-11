@@ -260,18 +260,84 @@ NPM helps install, update, remove and manage these dependencies.
 - `node` — Open Node.js REPL to run JavaScript commands directly.
 - `Ctrl + C` — Stop a running process or exit REPL.
 
+# Node.js REPL and CLI
+
+Node.js provides two ways to run JavaScript code:
+
+1. REPL
+2. CLI
+
 ### What Is REPL?
 
 REPL stands for **Read-Eval-Print-Loop**.
 
 It allows us to write and execute JavaScript commands directly in the terminal without creating a JavaScript file.
 
+- **Read:** Reads the JavaScript code you enter.
+- **Evaluate:** Executes the code.
+- **Print:** Displays the result.
+- **Loop:** Waits for the next command.
+
 **Example:**
 
-```js
-> 5 + 5
-10
+Open your terminal or CMD and type:
 
-> console.log("Hello")
-Hello
-```
+    node
+
+Now you are inside the Node.js REPL.
+
+Write JavaScript code:
+
+    2 + 3
+
+Output:
+
+    5
+
+Another example:
+
+    console.log("Hello World");
+
+Output:
+
+    Hello World
+
+### Exit REPL
+
+To exit REPL, type:
+
+    .exit
+
+## CLI (Command Line Interface)
+
+CLI stands for **Command Line Interface**.
+
+- It allows users to interact with a computer or program using commands in a terminal.
+- In Node.js, we use CLI commands to execute JavaScript files and perform different tasks.
+
+**Example**
+
+First, create a JavaScript file named `app.js`.
+
+Write the following code:
+
+    console.log("Hello World");
+
+Now run this command in the terminal:
+
+    node app.js
+
+Output:
+
+    Hello World
+
+**In simple words:** CLI allows you to run JavaScript files and interact with Node.js using terminal commands.
+
+## Difference Between REPL and CLI
+
+| REPL | CLI |
+|---|---|
+| Stands for Read, Evaluate, Print, Loop. | Stands for Command Line Interface. |
+| Executes JavaScript code directly. | Runs JavaScript files using commands. |
+| No need to create a file. | Usually works with files and commands. |
+| Useful for quick testing. | Useful for running applications and scripts. |
