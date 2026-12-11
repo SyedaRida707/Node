@@ -206,3 +206,63 @@ Node.js architecture explains how Node.js receives requests, executes JavaScript
 4. **Callback Queue:** Holds ready-to-execute callbacks until they can be processed.
 5. **libuv:** A library used by Node.js to handle asynchronous operations. It provides the Event Loop and Thread Pool functionality.
 6. **Thread Pool:** Handles certain background tasks.
+
+# Node.js Installation
+
+Node.js installation means downloading and setting up Node.js on our computer so that we can execute JavaScript outside the browser.
+
+## 2.1 Verify Node.js Installation
+
+After installing Node.js, we can check whether Node.js and npm are successfully installed.
+
+**1. Check Node.js Version**
+node -v
+
+Example output: `v22.15.0`
+
+**2. Check npm Version**
+npm -v
+
+Example output: `10.9.2`
+
+If the versions are displayed, it means both have been successfully installed.
+
+## 2.2 What Is npm?
+
+- npm stands for **Node Package Manager**.
+- It is used to install and manage packages in Node.js projects.
+- It helps developers use ready-made code instead of writing everything from scratch.
+
+## 2.3 Node.js vs NPM
+
+| **Node.js** | **NPM** |
+|---|---|
+| JavaScript runtime. | Package manager. |
+| Runs JavaScript code. | Installs packages. |
+| Used for backend development. | Manages project dependencies. |
+| Can create servers. | Can install libraries. |
+
+**Dependencies:** Packages or libraries that a project needs to work properly.
+
+NPM helps install, update, remove and manage these dependencies.
+
+## 2.4 Important Commands
+
+- `node -v` — Check Node.js version.
+- `npm -v` — Check npm version.
+- `node index.js` — Execute a JavaScript file.
+- `node` — Open Node.js REPL to run JavaScript commands directly.
+- `Ctrl + C` — Stop a running process or exit REPL.
+
+### What Is REPL?
+
+REPL stands for **Read-Eval-Print-Loop**.
+
+It allows us to write and execute JavaScript commands directly in the terminal without creating a JavaScript file.
+
+**Example:**
+5 + 5
+10
+
+console.log("Hello")
+Hello
