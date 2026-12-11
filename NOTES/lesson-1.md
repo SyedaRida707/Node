@@ -264,8 +264,7 @@ NPM helps install, update, remove and manage these dependencies.
 
 Node.js provides two ways to run JavaScript code:
 
-1. REPL
-2. CLI
+1. REPL 2. CLI
 
 ### What Is REPL?
 
@@ -282,14 +281,14 @@ It allows us to write and execute JavaScript commands directly in the terminal w
 
 Open your terminal or CMD and type:
 ```bash
-    node
+node
 ```
 
 Now you are inside the Node.js REPL.
 
 Write JavaScript code:
 ```bash
-    2 + 3
+2 + 3
 ```
 
 Output:5
@@ -298,10 +297,11 @@ Output:5
 
 To exit REPL, type:
 ```bash
-    .exit
+.exit
 ```
+Or press Ctrl + C twice.
 
-## CLI (Command Line Interface)
+## What is CLI?
 
 CLI stands for **Command Line Interface**.
 
@@ -314,15 +314,24 @@ First, create a JavaScript file named `app.js`.
 
 Write the following code:
 ```bash
-    console.log("Hello World");
+console.log("Hello World");
 ```
 
 Now run this command in the terminal:
 ```bash
-    node app.js
+node app.js
 ```
 
 Output: Hello World
+
+## Important Node.js CLI Commands
+
+1. **`node`** — Opens REPL.
+2. **`node -v`** — Checks Node.js version.
+3. **`npm -v`** — Checks npm version.
+4. **`node index.js`** — Executes a JavaScript file.
+5. **`node --help`** — Displays Node.js help.
+6. **`node --watch index.js`** — Automatically restarts the program when files change.
 
 ## Difference Between REPL and CLI
 
