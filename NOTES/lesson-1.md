@@ -211,29 +211,35 @@ Node.js architecture explains how Node.js receives requests, executes JavaScript
 
 Node.js installation means downloading and setting up Node.js on our computer so that we can execute JavaScript outside the browser.
 
-## 2.1 Verify Node.js Installation
+## Verify Node.js Installation
 
 After installing Node.js, we can check whether Node.js and npm are successfully installed.
 
 **1. Check Node.js Version**
+
+```bash
 node -v
+```
 
 Example output: `v22.15.0`
 
 **2. Check npm Version**
+
+```bash
 npm -v
+```
 
 Example output: `10.9.2`
 
 If the versions are displayed, it means both have been successfully installed.
 
-## 2.2 What Is npm?
+## What Is npm?
 
 - npm stands for **Node Package Manager**.
 - It is used to install and manage packages in Node.js projects.
 - It helps developers use ready-made code instead of writing everything from scratch.
 
-## 2.3 Node.js vs NPM
+## Node.js vs NPM
 
 | **Node.js** | **NPM** |
 |---|---|
@@ -246,7 +252,7 @@ If the versions are displayed, it means both have been successfully installed.
 
 NPM helps install, update, remove and manage these dependencies.
 
-## 2.4 Important Commands
+## Important Commands
 
 - `node -v` — Check Node.js version.
 - `npm -v` — Check npm version.
@@ -261,8 +267,11 @@ REPL stands for **Read-Eval-Print-Loop**.
 It allows us to write and execute JavaScript commands directly in the terminal without creating a JavaScript file.
 
 **Example:**
-5 + 5
+
+```js
+> 5 + 5
 10
 
-console.log("Hello")
+> console.log("Hello")
 Hello
+```
