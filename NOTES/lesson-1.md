@@ -62,15 +62,22 @@ Examples:
 * It can handle thousands of simultaneous connections with ease.
 
 ### Event-Driven and Non-Blocking I/O:
-Node.js can handle multiple operations without waiting for each operation to finish one by one.
 
-Example:
+- Node.js uses an **event-driven and non-blocking approach** to handle multiple operations efficiently.
+- It does not wait for one operation to finish before handling other tasks.
+
+**Example:**
 
 Suppose a server needs to read a file.
 
-Instead of stopping all other work while waiting for the file, Node.js can continue handling other tasks.
+- Node.js starts reading the file.
+- Instead of waiting for the file to be read, it continues handling other requests.
+- When the file reading is completed, its callback function executes and processes the file data.
 
-This is called Non-Blocking I/O.
+**In simple words:**
+
+- **Non-Blocking I/O:** Node.js does not wait; it continues doing other tasks.
+- **Event-Driven:** When an operation is completed, its related callback function executes.
 
 ### Scalable for Modern Applications:
 Scalable means an application can handle more users and requests as it grows.
