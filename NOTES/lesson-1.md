@@ -171,3 +171,25 @@ Node.js uses different components to run JavaScript code and handle asynchronous
 | V8 Engine | Executes JavaScript code |
 | Libuv | Handles asynchronous operations |
 | Event Loop | Manages asynchronous tasks |
+
+## Features of Node.js
+
+- **Asynchronous:** Handles multiple operations efficiently.
+- **Non-blocking:** The entire server does not get blocked while waiting for one operation to complete.
+- **Single-threaded:** Uses a single main thread for JavaScript execution.
+- **Fast Execution:** Built on Google Chrome's V8 JavaScript engine.
+- **Event-driven:** Handles operations through events.
+- **Cross-platform:** Works on Windows, Linux, and macOS.
+- **Scalable:** Can handle multiple client requests efficiently.
+- **Open-source:** Free to use, and its source code is publicly available.
+
+# Node.js Architecture
+
+Node.js architecture explains how Node.js receives requests, executes JavaScript code and handles asynchronous operations.
+
+1. **V8 Engine:** Executes JavaScript code.
+2. **Call Stack:** Executes JavaScript functions.
+3. **Event Loop:** Helps manage asynchronous operations.
+4. **Callback Queue:** Holds ready-to-execute callbacks until they can be processed.
+5. **libuv:** A library used by Node.js to handle asynchronous operations. It provides the Event Loop and Thread Pool functionality.
+6. **Thread Pool:** Handles certain background tasks.
